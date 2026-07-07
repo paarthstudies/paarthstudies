@@ -131,3 +131,80 @@
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=paarthstudies&theme=tokyonight"/>
 
 </div>
+
+## 📈 Contribution Graph
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=paarthstudies&theme=tokyo-night&hide_border=true"/>
+
+</div>
+
+
+## 🚀 Featured Projects
+
+<div align="center">
+
+<a href="https://github.com/paarthstudies/CorePulse-AI">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=paarthstudies&repo=CorePulse-AI&theme=tokyonight&hide_border=true"/>
+</a>
+
+<a href="https://github.com/paarthstudies/Offline-AI-Assistant">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=paarthstudies&repo=Offline-AI-Assistant&theme=tokyonight&hide_border=true"/>
+</a>
+
+<a href="https://github.com/paarthstudies/Doc-search">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=paarthstudies&repo=Doc-search&theme=tokyonight&hide_border=true"/>
+</a>
+
+<a href="https://github.com/paarthstudies/Fracture-Detection">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=paarthstudies&repo=Fracture-Detection&theme=tokyonight&hide_border=true"/>
+</a>
+
+</div>
+
+
+## 👀 Profile Views
+
+<div align="center">
+
+<img src="https://komarev.com/ghpvc/?username=paarthstudies&label=Profile%20Views&color=0e75b6&style=for-the-badge"/>
+
+</div>
+
+
+<div align="center">
+
+<img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="450"/>
+
+</div>
+
+
+<div align="center">
+
+<img src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif" width="450"/>
+
+</div>
+
+
+<div align="center">
+
+<img src="https://media.giphy.com/media/f3iwJFOVOwuy7K6FFw/giphy.gif" width="450"/>
+
+</div>
+
+
+<div align="center">
+
+<img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="450"/>
+
+</div>
+
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/paarthstudies/paarthstudies/output/github-contribution-grid-snake-dark.svg" alt="Snake Animation"/>
+
+</div>
