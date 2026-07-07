@@ -3,7 +3,7 @@
 
 <div align="center">
 
-### A Passionate CSE Student | Data Scientist | ML Enthusiast | AI Builder
+### CSE Student | Data Scientist | ML Enthusiast | Gen-AI Passionate 
 
 <br>
 
@@ -14,10 +14,32 @@
 <sub>
 ☕ <b>Code + Coffee = Bliss</b> &nbsp;|&nbsp;
 📚 <b>Reader</b> &nbsp;|&nbsp;
-🐯 <b>Tiger Safari Enthusiast</b> &nbsp;|&nbsp;
 💬 <b>Always up for a great conversation</b>
 </sub>
 
+<div align="center">
+
+<a href="https://www.linkedin.com/in/paarth-khonde-2437312a8" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="mailto:paarthstudies@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<a href="https://x.com/Paarth_K36" target="_blank">
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
+</a>
+
+<a href="https://leetcode.com/u/P44RTH_007/" target="_blank">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+</a>
+
+<a href="https://www.instagram.com/spam_parth/" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
+
+</div>
 </div>
 <!--
 **paarthstudies/paarthstudies** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
