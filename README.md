@@ -1,11 +1,12 @@
+
+## Hi 👋, I'm Paarth
+<br>
+
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=42&duration=3000&pause=1200&color=7AA2F7&center=true&vCenter=true&repeat=true&width=900&height=80&lines=Techie+by+Day;Dreamer+by+Night"/>
 
 </div>
-
-
- ## Hi 👋, I'm Paarth 
 
 <br>
 
