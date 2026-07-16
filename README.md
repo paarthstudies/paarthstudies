@@ -5,23 +5,20 @@
 </div>
 
 
-# Hi 👋, I'm Paarth Khonde
-
+ ## Hi 👋, I'm Paarth 
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=34&duration=3500&pause=1200&color=7AA2F7&center=true&vCenter=true&width=900&lines=Fuelled+by+Coffee+☕;Techie+by+Day,+Dreamer+by+Night.;Turning+Ideas+into+Intelligent+Systems." />
-
-</div>
-
----
-
 # 💫 About Me
+
+<div align="center">
 
 🎓 **Data Science Student** &nbsp; | &nbsp;
 🤖 **AI Systems Builder** &nbsp; | &nbsp;
 🧠 **ML Enthusiast** &nbsp; | &nbsp;
 🚀 **Aspiring SDE**
+
+</div>
 
 <div align="center">
 
@@ -196,15 +193,6 @@
 
 </div>
 
----
-
-# 🚀 What I'm Working On
-
-- 🤖 Building **AI-powered applications** using **LLMs & AI Agents**
-- 📚 Exploring **Generative AI** and **Agentic Workflows**
-- ⚙️ Learning **MLOps** for deploying scalable ML systems
-- ☁️ Strengthening my knowledge of **Cloud Computing**
-- 🚀 Improving my **Backend Engineering** skills with FastAPI
 
 ---
 
@@ -252,7 +240,6 @@
 
 ### Thanks for stopping by! ⭐
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=4000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=700&lines=Turning+Ideas+into+Intelligent+Systems.;Always+Learning+Something+New.;Let's+Build+Something+Amazing!+🚀;Happy+Coding!+💻"/>
 
 <br>
 
